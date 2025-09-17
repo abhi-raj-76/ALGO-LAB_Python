@@ -1,0 +1,10 @@
+import numpy as np
+arr1d = np.array([1,2,3])
+arr2d = np.array([[1,2],[3,4]])
+arr3d = np.array([[[1,2],[3,4]],[[5,6],[7,8]]])
+print("1D:")
+for x in arr1d: print(x)
+print("2D:")
+for row in arr2d: print(row)
+print("3D:")
+for matrix in arr3d: print(matrix)
