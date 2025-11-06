@@ -1,0 +1,1 @@
+#Strip leading and trailing spaces from each string in the tweet column.
